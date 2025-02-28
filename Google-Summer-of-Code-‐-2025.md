@@ -3,7 +3,7 @@ Hi Everyone
 Thank you for your interest in contributing to OpenMS streamlit templates!
 
 ## Community Building Phase (February 27th - March 24th)
-During the community building phase of Google Summer of Code (GSoC), we expect those interested to start to get familiar with the codebase. 
+During the community building phase of Google Summer of Code (GSoC), we expect those interested to introduce themselves, submit their application to OpenMS and to Google and to get familiar with the codebase. 
 In addition to the official OpenMS guidelines please 
 1. Please check out the official guidelines for [OpenMS GSoC](https://www.openms.org/news/gsoc2025/) including Google's official guidelines
 2. Join the discord server and introduce yourself. Be sure to tag @Arslan Siraj, @jcharkow and @Tom Muller!
