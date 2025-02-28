@@ -9,7 +9,7 @@ In addition to the official OpenMS guidelines please
 2. Join the discord server and introduce yourself. Be sure to tag @Arslan Siraj, @jcharkow and @Tom Muller!
 2. Checkout the official template [documentation](https://abi-services.cs.uni-tuebingen.de/streamlit-template/?workspace=fbbcd1ee-f5f4-11ef-bf3c-0242ac140007) and some webapps that use the streamlit-template showcased [here](https://openms.de/)
    - If you run into any issues with the web apps please open an [issue](https://github.com/OpenMS/streamlit-template/issues)
-3. If you have a windows computer, download the installer
+3. If you have a windows computer, download the installer from the [Streamlit-template WebApp](https://abi-services.cs.uni-tuebingen.de/streamlit-template/?workspace=fbbcd1ee-f5f4-11ef-bf3c-0242ac140007)
 4. Clone the Github repository 
 5. We are continuously testing the web-app templates. If you have any issues running locally, please open an [issue](https://github.com/OpenMS/streamlit-template/issues)
 6. Over the next few weeks we will be adding issues with the tag GSoC. If you feel that you have the adequate skills to solve this please comment on the issue and outline your plan.
