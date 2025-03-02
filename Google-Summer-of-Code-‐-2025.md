@@ -14,7 +14,7 @@ In addition to the official OpenMS guidelines please
 5. We are continuously testing the web-app templates. If you have any issues running locally, please open an [issue](https://github.com/OpenMS/streamlit-template/issues)
 6. Over the next few weeks we will be adding issues with the tag GSoC. If you feel that you have the adequate skills to solve this please comment on the issue and outline your plan.
    - Feel free to also check out other issues not tagged with GSoC however these might be more advanced or more time consuming. 
-7. For more pyopenms specific projects please review the pyopenms [tutorial](https://pyopenms-viz.readthedocs.io/en/latest/index.html) and keep an eye on the main OpenMS github page for GSoC [issues](https://github.com/OpenMS/OpenMS/labels/GSoC%202025)
+7. Many of the webapps are integrated with pyopenms. Please review the pyopenms [tutorial](https://pyopenms-viz.readthedocs.io/en/latest/index.html) and keep an eye on the main OpenMS github page for GSoC [issues](https://github.com/OpenMS/OpenMS/labels/GSoC%202025) that relate to pyopenms.
 
 
 Thank you for your interest and we are excited to hear from you! :rocket: 
