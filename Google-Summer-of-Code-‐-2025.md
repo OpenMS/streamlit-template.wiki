@@ -6,7 +6,7 @@ Thank you for your interest in contributing to OpenMS streamlit templates!
 During the community building phase of Google Summer of Code (GSoC), we expect those interested to introduce themselves, submit their application to OpenMS and to Google and to get familiar with the codebase. 
 In addition to the official OpenMS guidelines please 
 1. Please check out the official guidelines for [OpenMS GSoC](https://www.openms.org/news/gsoc2025/) including Google's official guidelines
-2. Join the discord server and introduce yourself. Be sure to tag @Arslan Siraj, @jcharkow and @Tom Muller!
+2. Join the discord server and introduce yourself. Be sure to tag @Arslan Siraj, @Josh and @Tom Muller!
 2. Checkout the official template [documentation](https://abi-services.cs.uni-tuebingen.de/streamlit-template/?workspace=fbbcd1ee-f5f4-11ef-bf3c-0242ac140007) and some webapps that use the streamlit-template showcased [here](https://openms.de/)
    - If you run into any issues with the web apps please open an [issue](https://github.com/OpenMS/streamlit-template/issues)
 3. If you have a windows computer, download the installer from the [Streamlit-template WebApp](https://abi-services.cs.uni-tuebingen.de/streamlit-template/?workspace=fbbcd1ee-f5f4-11ef-bf3c-0242ac140007)
